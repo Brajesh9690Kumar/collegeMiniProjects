@@ -1,0 +1,27 @@
+#caclulater{
+    border: 2px solid rgb(25, 20, 11);
+    border-radius: 34px;
+    width: 200px;
+}
+#display{
+    
+background-color: bl;
+    margin:20px;
+    width: 150px;
+    font-size: 30px;
+
+}
+.button-conatiner{
+    color: black;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+.button{
+    color: blue;
+    background-color: bisque;
+    width: 50px;
+    height: 50px;
+    margin: 3px;
+}
